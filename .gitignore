@@ -1,0 +1,15 @@
+venv/
+uploads/
+outputs/
+ffmpeg/
+fpcalc.exe
+library.db
+*.log
+.claude/
+
+# large bytecode-analysis artifacts
+all_funcs_by_line.txt
+app_bytecode_dump.txt
+app_disassembly.txt
+full_bytecode.txt
+err.txt
